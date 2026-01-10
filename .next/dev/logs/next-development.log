@@ -1,0 +1,147 @@
+[00:00:01.007] Server  LOG     ✓ Ready in 810ms
+[00:00:02.172] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:00:04.419] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:00:13.114] Server  LOG     ✓ Compiled in 527ms
+[00:00:28.752] Server  LOG     ✓ Compiled in 116ms
+[00:00:40.624] Server  LOG     ✓ Compiled in 39ms
+[00:01:12.141] Server  LOG     ✓ Compiled in 57ms
+[00:01:23.354] Server  LOG     ✓ Compiled in 47ms
+[00:01:26.661] Server  LOG     ✓ Compiled in 62ms
+[00:01:35.354] Server  LOG     ✓ Compiled in 44ms
+[00:02:07.724] Server  LOG     ✓ Compiled in 77ms
+[00:02:29.916] Browser ERROR   ./app/layout.tsx:23:14
+Parsing ecmascript source code failed
+  21 |         {children}
+  22 |       </main>
+> 23 |       </body>
+     |              ^
+> 24 |     </html>
+     | ^^^^^
+  25 |   );
+  26 | }
+
+Expected '</', got 'jsx text (
+    )'
+[00:03:01.269] Server  LOG     ✓ Compiled in 46ms
+[00:03:05.925] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:03:45.866] Server  LOG     ✓ Compiled in 157ms
+[00:04:32.586] Server  LOG     ✓ Compiled in 76ms
+[00:04:48.046] Server  LOG     ✓ Compiled in 90ms
+[00:07:11.808] Server  ERROR   ⨯ ReferenceError: HeaderWrapper is not defined
+[00:07:11.879] Server  ERROR   ⨯ ReferenceError: HeaderWrapper is not defined
+[00:07:12.417] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:07:12.417] Browser ERROR   uncaughtError: ReferenceError: HeaderWrapper is not defined
+[00:07:16.809] Server  WARN    ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+[00:07:17.594] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:07:57.451] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:08:43.437] Server  LOG     ✓ Compiled in 47ms
+[00:08:43.918] Browser ERROR   uncaughtError: ReferenceError: hidden is not defined
+[00:08:45.203] Server  WARN    ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+[00:08:45.232] Server  LOG     ✓ Compiled in 38ms
+[00:08:45.664] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:09:22.804] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:10:55.632] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:12:28.641] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:14:20.625] Server  LOG     ✓ Compiled in 238ms
+[00:14:28.820] Server  LOG     ✓ Compiled in 54ms
+[00:14:53.959] Server  LOG     ✓ Compiled in 44ms
+[00:14:54.059] Browser ERROR   uncaughtError: ReferenceError: offset is not defined
+[00:15:10.449] Server  WARN    ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+[00:15:10.474] Server  LOG     ✓ Compiled in 127ms
+[00:15:11.725] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:15:19.653] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:15:46.787] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:16:54.970] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:16:59.427] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:17:05.309] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:22:13.739] Server  LOG     ✓ Compiled in 479ms
+[00:22:30.093] Server  LOG     ✓ Compiled in 91ms
+[00:22:38.661] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:23:52.416] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:34:09.542] Server  LOG     ✓ Compiled in 125ms
+[00:34:17.774] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:34:27.230] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:35:07.892] Server  LOG     ✓ Compiled in 191ms
+[00:35:26.534] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:36:00.533] Server  LOG     ✓ Compiled in 78ms
+[00:36:10.014] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:39:55.324] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:40:16.098] Server  LOG     ✓ Compiled in 179ms
+[00:40:41.596] Server  LOG     ✓ Compiled in 68ms
+[00:41:21.659] Server  LOG     ✓ Compiled in 69ms
+[01:01:38.993] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[01:01:41.694] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[01:01:42.676] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[01:01:43.332] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[01:01:43.951] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[01:01:44.544] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[01:01:45.087] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[01:06:30.680] Server  WARN    ⚠ Cross origin request detected from 192.168.29.233 to /_next/* resource. In a future major version of Next.js, you will need to explicitly configure "allowedDevOrigins" in next.config to allow this.
+Read more: https://nextjs.org/docs/app/api-reference/config/next-config-js/allowedDevOrigins
+[01:06:30.845] Browser ERROR   A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+%s%s https://react.dev/link/hydration-mismatch 
+
+  ...
+    <HotReload globalError={[...]} webSocket={WebSocket} staticIndicatorState={{pathname:null, ...}}>
+      <AppDevOverlayErrorBoundary globalError={[...]}>
+        <ReplaySsrOnlyErrors>
+        <DevRootHTTPAccessFallbackBoundary>
+          <HTTPAccessFallbackBoundary notFound={<NotAllowedRootHTTPFallbackError>}>
+            <HTTPAccessFallbackErrorBoundary pathname="/latest-job" notFound={<NotAllowedRootHTTPFallbackError>} ...>
+              <RedirectBoundary>
+                <RedirectErrorBoundary router={{...}}>
+                  <Head>
+                  <__next_root_layout_boundary__>
+                    <SegmentViewNode type="layout" pagePath="layout.tsx">
+                      <SegmentTrieNode>
+                      <link>
+                      <script>
+                      <script>
+                      <script>
+                      <RootLayout>
+                        <html
+                          lang="en"
+-                         __gchrome_remoteframetoken="7baf3d11b817e3a075f645c5c0c3b466"
+                        >
+                          ...
+                            <LatestJobsFilterInfinite>
+                              <section className="mx-auto ma...">
+                                <div>
+                                <div className="grid grid-...">
+                                  <div className="relative m...">
+                                    <Search>
+                                    <input
+                                      value=""
+                                      onChange={function onChange}
+                                      placeholder="Search post, department, state"
+                                      className="w-full rounded-xl border py-2.5 pl-10 pr-4 text-sm focus:border-indig..."
+-                                     __gchrome_uniqueid="1"
+                                    >
+                                  <select
+                                    value="All"
+                                    onChange={function onChange}
+                                    className="rounded-xl border px-4 py-2.5 text-sm"
+-                                   __gchrome_uniqueid="2"
+                                  >
+                                ...
+                  ...
+
+[01:11:34.786] Server  WARN    ⚠ Fast Refresh had to perform a full reload when ./app/components/MainContentPanel/MainContent.tsx changed. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+[01:11:34.824] Server  LOG     ✓ Compiled in 0ms
+[01:11:34.927] Server  WARN    ⚠ Fast Refresh had to perform a full reload when ./app/components/MainContentPanel/MainContent.tsx changed. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+[01:11:35.167] Server  WARN    ⚠ Fast Refresh had to perform a full reload when ./app/components/MainContentPanel/MainContent.tsx changed. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+[01:11:35.555] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[01:11:47.756] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[01:11:49.875] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[01:11:58.911] Server  LOG     ✓ Compiled in 682ms
+[01:11:59.032] Server  WARN    ⚠ Fast Refresh had to perform a full reload when ./app/components/MainContentPanel/MainContent.tsx changed. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+[01:11:59.583] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold

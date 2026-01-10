@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 18, "column": 0}, "map": {"version":3,"sources":["file:///Users/kumarranjan/Documents/UI/sarkari-ui/app/unauthorized/page.tsx"],"sourcesContent":["export default function Unauthorized() {\n    return (\n      <div style={{ padding: 40 }}>\n        <h1>403 - Unauthorized</h1>\n        <p>You do not have permission to access this page.</p>\n      </div>\n    );\n  }"],"names":[],"mappings":";;;;;;AAAe,SAAS;IACpB,qBACE,8OAAC;QAAI,OAAO;YAAE,SAAS;QAAG;;0BACxB,8OAAC;0BAAG;;;;;;0BACJ,8OAAC;0BAAE;;;;;;;;;;;;AAGT"}}]
+}

@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 4, "column": 0}, "map": {"version":3,"sources":["file:///Users/kumarranjan/Documents/UI/sarkari-ui/app/admin/layout.tsx"],"sourcesContent":["import React from \"react\";\n\nexport default function AdminDashboardLayout({\n  children,\n}: {\n  children: React.ReactNode;\n}) {\n  return (\n    <div>\n      <header style={{ padding: 20, background: \"#222\", color: \"white\" }}>\n        <h2>Admin Panel</h2>\n      </header>\n\n      <main style={{ padding: 20 }}>\n        {children}\n      </main>\n    </div>\n  );\n}"],"names":[],"mappings":";;;;;;AAEe,SAAS,qBAAqB,EAC3C,QAAQ,EAGT;IACC,qBACE,8OAAC;;0BACC,8OAAC;gBAAO,OAAO;oBAAE,SAAS;oBAAI,YAAY;oBAAQ,OAAO;gBAAQ;0BAC/D,cAAA,8OAAC;8BAAG;;;;;;;;;;;0BAGN,8OAAC;gBAAK,OAAO;oBAAE,SAAS;gBAAG;0BACxB;;;;;;;;;;;;AAIT"}}]
+}

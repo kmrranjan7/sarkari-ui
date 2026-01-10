@@ -1,5 +1,29 @@
 @import "tailwindcss";
 
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Optional: nicer focus & shadows */
+@layer utilities {
+  .shadow-soft {
+    box-shadow: 0 10px 25px -10px rgba(31, 41, 55, 0.2);
+  }
+  .shadow-soft-sm {
+    box-shadow: 0 8px 18px -12px rgba(31, 41, 55, 0.15);
+  }
+  .glass {
+    background: rgba(255, 255, 255, 0.85);
+    backdrop-filter: blur(8px);
+    border: 1px solid rgba(229, 231, 235, 0.7);
+  }
+  .focus-ring {
+    @apply outline-none ring-2 ring-indigo-500 ring-offset-2 ring-offset-white;
+  }
+}
+
+
+
 :root {
   --background: #ffffff;
   --foreground: #171717;
@@ -23,4 +47,28 @@ body {
   background: var(--background);
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
+}
+/* Hide horizontal scrollbar completely */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+  height: 0;
+}
+
+/* Firefox */
+.no-scrollbar {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+/* iOS Safari fix */
+.no-scrollbar {
+  -webkit-overflow-scrolling: touch;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
 }

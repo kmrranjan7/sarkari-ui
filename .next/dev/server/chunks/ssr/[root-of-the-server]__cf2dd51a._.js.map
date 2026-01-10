@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 18, "column": 0}, "map": {"version":3,"sources":["file:///Users/kumarranjan/Documents/UI/sarkari-ui/app/latest-job/page.tsx"],"sourcesContent":["\n\nexport const metadata = {\n  title: \"Latest Government Jobs | SarkariJobs\",\n  description: \"Find latest government jobs, notifications, vacancies, and updates\",\n};\n\nexport default function LatestJobPage() {\n  return (\n    <main className=\"mx-auto max-w-7xl px-4 py-6\">\n      <LatestJobsFilterInfinite />\n    </main>\n  );\n}"],"names":[],"mappings":";;;;;;;;AAEO,MAAM,WAAW;IACtB,OAAO;IACP,aAAa;AACf;AAEe,SAAS;IACtB,qBACE,8OAAC;QAAK,WAAU;kBACd,cAAA,8OAAC;;;;;;;;;;AAGP"}}]
+}
